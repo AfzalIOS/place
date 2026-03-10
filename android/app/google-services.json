@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "24711454160",
+    "project_id": "test-a274e",
+    "storage_bucket": "test-a274e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:24711454160:android:44f1b511f914be345b6dd5",
+        "android_client_info": {
+          "package_name": "com.example.cris"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDPfvWUs5m7y0P78qFNkL7dbOnVYXUTIbI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
